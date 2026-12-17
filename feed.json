@@ -1,6 +1,23 @@
 {
   "rows": [
     {
+      "id": "sns-b-3msbksdms4226",
+      "network": "Bluesky",
+      "author": "ocuuda.com",
+      "date": "2026-08-04",
+      "url": "https://bsky.app/profile/ocuuda.com/post/3msbksdms4226",
+      "name": "マテリアルのノード素材化",
+      "app": "3D制作",
+      "title": "視差と虹色のきらめきを素材化",
+      "manual": "作品ごとに同じノードを組み直す",
+      "outcome": "効果別にノードを保存して再利用する",
+      "source": "マテリアルのノード",
+      "fmt": "再利用できる素材",
+      "note": "読み込み先のソフトとノードの互換性",
+      "desc": "視差表現と虹色のきらめきのノード構成を、それぞれ独立した素材として管理する制作例です。作者が公開した作業例で、配布の有無や対応環境は未確認です。",
+      "phaseIndex": 0
+    },
+    {
       "id": "sns-r-1udxogf",
       "network": "Reddit",
       "author": "Mix3DDesign",
