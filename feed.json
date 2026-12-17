@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "id": "sns-r-1udxogf",
+      "network": "Reddit",
+      "author": "Mix3DDesign",
+      "name": "Blender シェーダープレビュー",
+      "app": "Blender",
+      "url": "https://www.reddit.com/r/blender/comments/1udxogf/i_was_tired_of_reconnecting_shader_nodes_just_to/",
+      "title": "配線を変えずにノード出力を確認",
+      "manual": "ノードをつなぎ替えて結果を見る",
+      "outcome": "カーソルを重ねて出力を表示",
+      "source": "シェーダーノード",
+      "fmt": "出力プレビュー",
+      "note": "対象ノードと無料版の機能範囲",
+      "phaseIndex": 1,
+      "desc": "Blenderのシェーダーエディターでノードにカーソルを重ね、出力を見比べる方法です。作者による製品紹介で、無料版と有料版があります。"
+    }
+  ]
+}
